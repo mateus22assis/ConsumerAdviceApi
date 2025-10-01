@@ -1,0 +1,14 @@
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\bin\Debug\net9.0\ConsumerAdviceApi.exe
+C:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\bin\Debug\net9.0\ConsumerAdviceApi.deps.json
+C:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\bin\Debug\net9.0\ConsumerAdviceApi.runtimeconfig.json
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\bin\Debug\net9.0\ConsumerAdviceApi.dll
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\bin\Debug\net9.0\ConsumerAdviceApi.pdb
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\ConsumerAdviceApi.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\ConsumerAdviceApi.AssemblyInfoInputs.cache
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\ConsumerAdviceApi.AssemblyInfo.cs
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\ConsumerAdviceApi.csproj.CoreCompileInputs.cache
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\ConsumerAdviceApi.dll
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\refint\ConsumerAdviceApi.dll
+c:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\ConsumerAdviceApi.pdb
+C:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\ConsumerAdviceApi.genruntimeconfig.cache
+C:\Users\mateu.LAPTOP-EUPP0617\Documents\ConsumerAdviceApi\ConsumerAdviceApi\obj\Debug\net9.0\ref\ConsumerAdviceApi.dll
